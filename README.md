@@ -2,15 +2,17 @@ Più di un anno fa, il subreddit r/FortNiteBR ha implementato una sua valuta, i 
 
 Grazie a questo bot mi è stato possibile comprare il portatile che ho utilizzato nel corso dell'università e possiedo tutt'ora.
 
-INSTALLAZIONE
+INSTALLAZIONE<br/>
 Questo progetto si compone come segue:
 
-discord bot
-    |_src
-    |  |_index.js
-    |_ISTRUZIONI.txt
-    |_package-lock.json
-    |_package.json
+```
+discord bot  
+├── src  
+│   └── index.js   
+├── package-lock.json  
+└── package.json  
+```
+
 
 Per avviare il tutto:
     - Aggiungere all'interno del folder "discord bot" il file ".env". Tale file dovrà contenere la riga "TOKEN = ...", sostituendo ai "..." il token del vostro bot discord.
